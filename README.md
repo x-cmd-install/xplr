@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 1 | 0 | 1 |
-| last60d | 2026-09-30 | 3 | 6 | 0 | 2 | 1 | 17 |
-| 90d | 2026-08-31 | 4 | 14 | 0 | 3 | 1 | 24 |
-| last180d | 2026-06-02 | 5 | 21 | 0 | 3 | 1 | 50 |
-| 360d | 2025-12-04 | 6 | 23 | 0 | 6 | 2 | 55 |
-| last720d | 2024-12-09 | 9 | 37 | 0 | 17 | 3 | 79 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 1 | 0 | 1 |
+| last60d | 2026-10-01 | 3 | 6 | 0 | 2 | 1 | 17 |
+| 90d | 2026-09-01 | 4 | 14 | 0 | 3 | 1 | 24 |
+| last180d | 2026-06-03 | 5 | 21 | 0 | 3 | 1 | 50 |
+| 360d | 2025-12-05 | 6 | 23 | 0 | 6 | 2 | 51 |
+| last720d | 2024-12-10 | 9 | 37 | 0 | 17 | 3 | 79 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for xplr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:42:25Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:34:39Z._
