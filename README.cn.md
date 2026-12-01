@@ -32,7 +32,7 @@ x install xplr
 
 - **Code-Review** (2/10) — Found 6/25 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
 
@@ -48,7 +48,7 @@ x install xplr
 
 ## 流行度
 
-- **Star**: 4,856 · **Fork**: 96 · **开放 issue**: 279 · **贡献者**: 40
+- **Star**: 4,857 · **Fork**: 96 · **开放 issue**: 279 · **贡献者**: 40
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install xplr
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 1 | 0 | 1 |
-| last60d | 2026-10-01 | 3 | 6 | 0 | 2 | 1 | 17 |
-| 90d | 2026-09-01 | 4 | 14 | 0 | 3 | 1 | 24 |
-| last180d | 2026-06-03 | 5 | 21 | 0 | 3 | 1 | 50 |
-| 360d | 2025-12-05 | 6 | 23 | 0 | 6 | 2 | 51 |
-| last720d | 2024-12-10 | 9 | 37 | 0 | 17 | 3 | 79 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 1 | 0 | 1 |
+| last60d | 2026-10-02 | 3 | 6 | 0 | 2 | 1 | 17 |
+| 90d | 2026-09-02 | 4 | 14 | 0 | 3 | 1 | 24 |
+| last180d | 2026-06-04 | 5 | 21 | 0 | 3 | 1 | 50 |
+| 360d | 2025-12-06 | 6 | 23 | 0 | 6 | 2 | 51 |
+| last720d | 2024-12-11 | 9 | 37 | 0 | 17 | 3 | 79 |
 
 ## Release 资产
 
@@ -96,4 +96,4 @@ xplr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:34:40Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:55:06Z._

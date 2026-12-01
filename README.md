@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Code-Review** (2/10) — Found 6/25 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,856 · **Forks**: 96 · **Open issues**: 279 · **Contributors**: 40
+- **Stars**: 4,857 · **Forks**: 96 · **Open issues**: 279 · **Contributors**: 40
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 1 | 0 | 1 |
-| last60d | 2026-10-01 | 3 | 6 | 0 | 2 | 1 | 17 |
-| 90d | 2026-09-01 | 4 | 14 | 0 | 3 | 1 | 24 |
-| last180d | 2026-06-03 | 5 | 21 | 0 | 3 | 1 | 50 |
-| 360d | 2025-12-05 | 6 | 23 | 0 | 6 | 2 | 51 |
-| last720d | 2024-12-10 | 9 | 37 | 0 | 17 | 3 | 79 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 1 | 0 | 1 |
+| last60d | 2026-10-02 | 3 | 6 | 0 | 2 | 1 | 17 |
+| 90d | 2026-09-02 | 4 | 14 | 0 | 3 | 1 | 24 |
+| last180d | 2026-06-04 | 5 | 21 | 0 | 3 | 1 | 50 |
+| 360d | 2025-12-06 | 6 | 23 | 0 | 6 | 2 | 51 |
+| last720d | 2024-12-11 | 9 | 37 | 0 | 17 | 3 | 79 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for xplr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:34:39Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:55:05Z._
