@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3814122,
       "digest": "sha256:bda62fc9bf323e25e5e667c584e44328ca481981f72cafd3c2441107fc7a3755",
-      "download_count": 93,
+      "download_count": 94,
       "created_at": "2026-10-25T18:29:06Z",
       "updated_at": "2026-10-25T18:29:07Z",
       "browser_download_url": "https://github.com/sayanarijit/xplr/releases/download/v1.2.2/xplr-linux-aarch64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:781d2b967ab1f1c690012ca82ff39a7c12356a4110c0a27adc5b1967d6c1a6cf",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-10-25T18:29:06Z",
       "updated_at": "2026-10-25T18:29:06Z",
       "browser_download_url": "https://github.com/sayanarijit/xplr/releases/download/v1.2.2/xplr-linux-arm.tar.gz.asc"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4035755,
       "digest": "sha256:3e0b6681d9155dc7201d0a964511fafaefe9a4c777ed19443738c5d7bd14ee3a",
-      "download_count": 347,
+      "download_count": 357,
       "created_at": "2026-10-25T18:29:06Z",
       "updated_at": "2026-10-25T18:29:07Z",
       "browser_download_url": "https://github.com/sayanarijit/xplr/releases/download/v1.2.2/xplr-linux.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:3fc0f98aa026c840917012c3855dd17b19ddb81f701e0e0473b6bb8f74db7abb",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-10-25T18:29:06Z",
       "updated_at": "2026-10-25T18:29:07Z",
       "browser_download_url": "https://github.com/sayanarijit/xplr/releases/download/v1.2.2/xplr-linux.tar.gz.asc"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 3520907,
       "digest": "sha256:4f5ad87592478341f575bda135f364d82be91554edc70566f71571236c8fd3ad",
-      "download_count": 135,
+      "download_count": 142,
       "created_at": "2026-10-25T18:29:06Z",
       "updated_at": "2026-10-25T18:29:07Z",
       "browser_download_url": "https://github.com/sayanarijit/xplr/releases/download/v1.2.2/xplr-macos-aarch64.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:ee1c533f8e0982b134cf864e8b0aec7ddf2f20b0c580f53706c8af7d5b924240",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-10-25T18:29:06Z",
       "updated_at": "2026-10-25T18:29:07Z",
       "browser_download_url": "https://github.com/sayanarijit/xplr/releases/download/v1.2.2/xplr-macos.tar.gz.asc"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 3317760,
       "digest": "sha256:b9275a6487c56c334df8563393ce98fede7bc830927d1306cdffa89df33cd314",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-10-25T18:31:50Z",
       "updated_at": "2026-10-25T18:31:51Z",
       "browser_download_url": "https://github.com/sayanarijit/xplr/releases/download/v1.2.2/xplr-v1.2.2.snap"
