@@ -1,212 +1,154 @@
-- repo: liguros_develop
-  srcname: app-misc/xplr
-  visiblename: app-misc/xplr
-  version: 1.1.2
-  origversion: null
+- repo: alpine_3_20
+  subrepo: community
+  srcname: xplr
+  binname: xplr
+  visiblename: xplr
+  version: 0.21.8
+  origversion: 0.21.8-r0
   status: outdated
-  summary: A hackable, minimal, fast TUI file explorer
+  summary: Hackable, minimal, fast TUI file explorer
   maintainers:
-    - rmicielski@purelymail.com
+    - omni+alpine@hack.org
   licenses:
     - MIT
-    - Apache-2.0
-    - GPL-3
-    - Unicode-3.0
-    - Unicode-DFS-2016
-    - WTFPL-2
-    - ZLIB
-  categories:
-    - app-misc
-- repo: pkgsrc_current
-  srcname: sysutils/xplr
+- repo: alpine_3_20
+  subrepo: community
+  srcname: xplr
+  binname: xplr-doc
+  visiblename: xplr-doc
+  version: 0.21.8
+  origversion: 0.21.8-r0
+  status: outdated
+  summary: Hackable, minimal, fast TUI file explorer (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: xplr
   binname: xplr
-  visiblename: sysutils/xplr
+  visiblename: xplr
+  version: 0.21.9
+  origversion: 0.21.9-r0
+  status: outdated
+  summary: Hackable, minimal, fast TUI file explorer
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: xplr
+  binname: xplr-doc
+  visiblename: xplr-doc
+  version: 0.21.9
+  origversion: 0.21.9-r0
+  status: outdated
+  summary: Hackable, minimal, fast TUI file explorer (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: xplr
+  binname: xplr
+  visiblename: xplr
+  version: 1.0.0
+  origversion: 1.0.0-r0
+  status: outdated
+  summary: Hackable, minimal, fast TUI file explorer
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: xplr
+  binname: xplr-doc
+  visiblename: xplr-doc
+  version: 1.0.0
+  origversion: 1.0.0-r0
+  status: outdated
+  summary: Hackable, minimal, fast TUI file explorer (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: xplr
+  binname: xplr
+  visiblename: xplr
+  version: 1.0.1
+  origversion: 1.0.1-r0
+  status: outdated
+  summary: Hackable, minimal, fast TUI file explorer
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: xplr
+  binname: xplr-doc
+  visiblename: xplr-doc
+  version: 1.0.1
+  origversion: 1.0.1-r0
+  status: outdated
+  summary: Hackable, minimal, fast TUI file explorer (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: xplr
+  binname: xplr
+  visiblename: xplr
+  version: 1.1.0
+  origversion: 1.1.0-r0
+  status: outdated
+  summary: Hackable, minimal, fast TUI file explorer
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: xplr
+  binname: xplr-doc
+  visiblename: xplr-doc
+  version: 1.1.0
+  origversion: 1.1.0-r0
+  status: outdated
+  summary: Hackable, minimal, fast TUI file explorer (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: xplr
+  binname: xplr
+  visiblename: xplr
   version: 1.2.2
-  origversion: null
+  origversion: 1.2.2-r0
   status: newest
   summary: Hackable, minimal, fast TUI file explorer
   maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - sysutils
-- repo: terra_40
-  srcname: rust-xplr
-  binname: rust-xplr-debugsource
-  visiblename: rust-xplr-debugsource
-  version: 1.0.0
-  origversion: 1.0.0-1.fc40
-  status: outdated
-  summary: Debug sources for package rust-xplr
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: pkgsrc_2026_3
-  srcname: sysutils/xplr
-  binname: xplr
-  visiblename: sysutils/xplr
-  version: 1.1.1
-  origversion: null
-  status: outdated
-  summary: Hackable, minimal, fast TUI file explorer
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - sysutils
-- repo: terra_40
-  srcname: rust-xplr
-  binname: rust-xplr-devel
-  visiblename: rust-xplr-devel
-  version: 1.0.0
-  origversion: 1.0.0-1.fc40
-  status: outdated
-  summary: Hackable, minimal, fast TUI file explorer
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: alpine_3_20
-  subrepo: community
-  srcname: xplr
-  binname: xplr
-  visiblename: xplr
-  version: 0.21.8
-  origversion: 0.21.8-r0
-  status: outdated
-  summary: Hackable, minimal, fast TUI file explorer
-  maintainers:
     - omni+alpine@hack.org
   licenses:
     - MIT
-- repo: alpine_3_20
+- repo: alpine_3_25
   subrepo: community
   srcname: xplr
   binname: xplr-doc
   visiblename: xplr-doc
-  version: 0.21.8
-  origversion: 0.21.8-r0
-  status: outdated
-  summary: Hackable, minimal, fast TUI file explorer (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: xplr
-  binname: xplr
-  visiblename: xplr
-  version: 0.21.9
-  origversion: 0.21.9-r0
-  status: outdated
-  summary: Hackable, minimal, fast TUI file explorer
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: xplr
-  binname: xplr-doc
-  visiblename: xplr-doc
-  version: 0.21.9
-  origversion: 0.21.9-r0
-  status: outdated
-  summary: Hackable, minimal, fast TUI file explorer (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: xplr
-  binname: xplr
-  visiblename: xplr
-  version: 1.0.0
-  origversion: 1.0.0-r0
-  status: outdated
-  summary: Hackable, minimal, fast TUI file explorer
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: xplr
-  binname: xplr-doc
-  visiblename: xplr-doc
-  version: 1.0.0
-  origversion: 1.0.0-r0
-  status: outdated
-  summary: Hackable, minimal, fast TUI file explorer (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: xplr
-  binname: xplr
-  visiblename: xplr
-  version: 1.0.1
-  origversion: 1.0.1-r0
-  status: outdated
-  summary: Hackable, minimal, fast TUI file explorer
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: liguros_stable
-  srcname: app-misc/xplr
-  visiblename: app-misc/xplr
-  version: 0.21.3
-  origversion: 0.21.3-r1
-  status: outdated
-  summary: A hackable, minimal, fast TUI file explorer
-  maintainers:
-    - rmicielski@purelymail.com
-  licenses:
-    - MIT
-    - Apache-2.0
-    - GPL-3
-    - MPL-2.0
-    - Unicode-DFS-2016
-  categories:
-    - app-misc
-- repo: alpine_3_23
-  subrepo: community
-  srcname: xplr
-  binname: xplr-doc
-  visiblename: xplr-doc
-  version: 1.0.1
-  origversion: 1.0.1-r0
-  status: outdated
-  summary: Hackable, minimal, fast TUI file explorer (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: xplr
-  binname: xplr
-  visiblename: xplr
-  version: 1.1.0
-  origversion: 1.1.0-r0
-  status: outdated
-  summary: Hackable, minimal, fast TUI file explorer
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: xplr
-  binname: xplr-doc
-  visiblename: xplr-doc
-  version: 1.1.0
-  origversion: 1.1.0-r0
-  status: outdated
+  version: 1.2.2
+  origversion: 1.2.2-r0
+  status: newest
   summary: Hackable, minimal, fast TUI file explorer (documentation)
   maintainers:
     - omni+alpine@hack.org
@@ -336,6 +278,42 @@
   origversion: null
   status: rolling
   summary: Hackable, minimal, fast TUI file explorer
+- repo: liguros_stable
+  srcname: app-misc/xplr
+  visiblename: app-misc/xplr
+  version: 0.21.3
+  origversion: 0.21.3-r1
+  status: outdated
+  summary: A hackable, minimal, fast TUI file explorer
+  maintainers:
+    - rmicielski@purelymail.com
+  licenses:
+    - MIT
+    - Apache-2.0
+    - GPL-3
+    - MPL-2.0
+    - Unicode-DFS-2016
+  categories:
+    - app-misc
+- repo: liguros_develop
+  srcname: app-misc/xplr
+  visiblename: app-misc/xplr
+  version: 1.1.2
+  origversion: null
+  status: outdated
+  summary: A hackable, minimal, fast TUI file explorer
+  maintainers:
+    - rmicielski@purelymail.com
+  licenses:
+    - MIT
+    - Apache-2.0
+    - GPL-3
+    - Unicode-3.0
+    - Unicode-DFS-2016
+    - WTFPL-2
+    - ZLIB
+  categories:
+    - app-misc
 - repo: macports
   srcname: sysutils/xplr
   binname: xplr
@@ -455,6 +433,19 @@
     - miguel.madrid.mencia@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: xplr
+  visiblename: xplr
+  version: 1.2.2
+  origversion: null
+  status: newest
+  summary: Hackable, minimal, fast TUI file explorer
+  maintainers:
+    - sayanarijit@gmail.com
+    - 94suryateja@gmail.com
+    - miguel.madrid.mencia@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: xplr
   visiblename: xplr
@@ -508,17 +499,6 @@
     - GPL-3.0-only AND MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: xplr
-  binname: xplr
-  visiblename: xplr
-  version: 1.0.1
-  origversion: 1.0.1-1
-  status: outdated
-  summary: A hackable, minimal, fast TUI file explorer
-  licenses:
-    - MIT
 - repo: pkgsrc_2026_2
   srcname: sysutils/xplr
   binname: xplr
@@ -526,6 +506,30 @@
   version: 1.1.0
   origversion: null
   status: outdated
+  summary: Hackable, minimal, fast TUI file explorer
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - sysutils
+- repo: pkgsrc_2026_3
+  srcname: sysutils/xplr
+  binname: xplr
+  visiblename: sysutils/xplr
+  version: 1.1.1
+  origversion: null
+  status: outdated
+  summary: Hackable, minimal, fast TUI file explorer
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - sysutils
+- repo: pkgsrc_current
+  srcname: sysutils/xplr
+  binname: xplr
+  visiblename: sysutils/xplr
+  version: 1.2.2
+  origversion: null
+  status: newest
   summary: Hackable, minimal, fast TUI file explorer
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -543,6 +547,30 @@
     - MIT
   categories:
     - Development/Debug
+- repo: terra_40
+  srcname: rust-xplr
+  binname: rust-xplr-debugsource
+  visiblename: rust-xplr-debugsource
+  version: 1.0.0
+  origversion: 1.0.0-1.fc40
+  status: outdated
+  summary: Debug sources for package rust-xplr
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
+- repo: terra_40
+  srcname: rust-xplr
+  binname: rust-xplr-devel
+  visiblename: rust-xplr-devel
+  version: 1.0.0
+  origversion: 1.0.0-1.fc40
+  status: outdated
+  summary: Hackable, minimal, fast TUI file explorer
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: terra_40
   srcname: rust-xplr
   binname: xplr
