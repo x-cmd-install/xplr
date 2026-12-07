@@ -48,7 +48,7 @@ x install xplr
 
 ## 流行度
 
-- **Star**: 4,857 · **Fork**: 96 · **开放 issue**: 279 · **贡献者**: 40
+- **Star**: 4,859 · **Fork**: 96 · **开放 issue**: 279 · **贡献者**: 40
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install xplr
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 1 | 0 | 1 |
-| last60d | 2026-10-07 | 3 | 6 | 0 | 2 | 1 | 17 |
-| 90d | 2026-09-07 | 4 | 14 | 0 | 3 | 1 | 24 |
-| last180d | 2026-06-09 | 5 | 21 | 0 | 3 | 1 | 50 |
-| 360d | 2025-12-11 | 5 | 22 | 0 | 6 | 2 | 51 |
-| last720d | 2024-12-16 | 9 | 37 | 0 | 17 | 3 | 79 |
+| 30d | 2026-11-07 | 0 | 0 | 0 | 1 | 0 | 1 |
+| last60d | 2026-10-08 | 3 | 6 | 0 | 2 | 1 | 16 |
+| 90d | 2026-09-08 | 4 | 14 | 0 | 3 | 1 | 23 |
+| last180d | 2026-06-10 | 5 | 21 | 0 | 3 | 1 | 50 |
+| 360d | 2025-12-12 | 5 | 22 | 0 | 6 | 2 | 51 |
+| last720d | 2024-12-17 | 9 | 37 | 0 | 17 | 3 | 79 |
 
 ## Release 资产
 
@@ -87,6 +87,18 @@ x install xplr
 | [xplr-macos.tar.gz.asc](https://github.com/sayanarijit/xplr/releases/download/v1.2.2/xplr-macos.tar.gz.asc) | 833 B | `native/darwin/x64` |
 | [xplr-v1.2.2.snap](https://github.com/sayanarijit/xplr/releases/download/v1.2.2/xplr-v1.2.2.snap) | 3.2 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/xplr) 上共有 **64** 个发行版报告此项目。**18** 个 ✅ 已是最新上游版本，**44** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `1.0.1` | ⚠️ outdated |
+| Homebrew | `1.2.2` | ✅ latest |
+| Nix unstable | `1.2.2` | ✅ latest |
+| Alpine edge | `1.2.2` | ✅ latest |
+| openSUSE Tumbleweed | `1.1.2` | ⚠️ outdated |
+
 ## 改进这些数据
 
 xplr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `xplr` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -96,4 +108,4 @@ xplr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:50:58Z._
+_数据快照: `data/card/261207.yml` · 2026-12-07T08:35:13Z._
