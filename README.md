@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,859 · **Forks**: 96 · **Open issues**: 279 · **Contributors**: 40
+- **Stars**: 4,860 · **Forks**: 96 · **Open issues**: 279 · **Contributors**: 40
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 0 | 0 | 1 | 0 | 1 |
-| last60d | 2026-10-08 | 3 | 6 | 0 | 2 | 1 | 16 |
-| 90d | 2026-09-08 | 4 | 14 | 0 | 3 | 1 | 23 |
-| last180d | 2026-06-10 | 5 | 21 | 0 | 3 | 1 | 50 |
-| 360d | 2025-12-12 | 5 | 22 | 0 | 6 | 2 | 51 |
-| last720d | 2024-12-17 | 9 | 37 | 0 | 17 | 3 | 79 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 1 | 0 | 1 |
+| last60d | 2026-10-09 | 3 | 6 | 0 | 2 | 1 | 16 |
+| 90d | 2026-09-09 | 4 | 14 | 0 | 3 | 1 | 23 |
+| last180d | 2026-06-11 | 5 | 21 | 0 | 3 | 1 | 50 |
+| 360d | 2025-12-13 | 5 | 22 | 0 | 6 | 2 | 51 |
+| last720d | 2024-12-18 | 9 | 37 | 0 | 17 | 3 | 79 |
 
 ## Release assets
 
@@ -87,18 +87,6 @@ Lowest-scoring checks:
 | [xplr-macos.tar.gz.asc](https://github.com/sayanarijit/xplr/releases/download/v1.2.2/xplr-macos.tar.gz.asc) | 833 B | `native/darwin/x64` |
 | [xplr-v1.2.2.snap](https://github.com/sayanarijit/xplr/releases/download/v1.2.2/xplr-v1.2.2.snap) | 3.2 MiB | `other` |
 
-## Distribution status
-
-Reported by **64** distros on [repology.org](https://repology.org/project/xplr). **18** are ✅ on the latest upstream release, **44** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.0.1` | ⚠️ outdated |
-| Homebrew | `1.2.2` | ✅ latest |
-| Nix unstable | `1.2.2` | ✅ latest |
-| Alpine edge | `1.2.2` | ✅ latest |
-| openSUSE Tumbleweed | `1.1.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for xplr lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `xplr` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +96,4 @@ Install metadata for xplr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T08:35:12Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:49:53Z._
