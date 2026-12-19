@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,867 · **Forks**: 97 · **Open issues**: 279 · **Contributors**: 40
+- **Stars**: 4,868 · **Forks**: 97 · **Open issues**: 279 · **Contributors**: 40
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 1 | 0 | 0 |
-| last60d | 2026-10-19 | 3 | 6 | 0 | 2 | 1 | 16 |
-| 90d | 2026-09-19 | 3 | 9 | 0 | 2 | 1 | 19 |
-| last180d | 2026-06-21 | 5 | 21 | 0 | 3 | 1 | 50 |
-| 360d | 2025-12-23 | 5 | 22 | 0 | 5 | 2 | 50 |
-| last720d | 2024-12-28 | 9 | 37 | 0 | 16 | 3 | 79 |
+| 30d | 2026-11-19 | 0 | 0 | 0 | 1 | 0 | 0 |
+| last60d | 2026-10-20 | 3 | 6 | 0 | 2 | 1 | 16 |
+| 90d | 2026-09-20 | 3 | 9 | 0 | 2 | 1 | 19 |
+| last180d | 2026-06-22 | 5 | 21 | 0 | 3 | 1 | 50 |
+| 360d | 2025-12-24 | 5 | 21 | 0 | 5 | 2 | 50 |
+| last720d | 2024-12-29 | 9 | 37 | 0 | 16 | 3 | 79 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for xplr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:37:51Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:28:15Z._
