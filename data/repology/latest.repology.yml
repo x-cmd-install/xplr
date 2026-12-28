@@ -1,3 +1,10 @@
+- repo: crates_io
+  srcname: xplr
+  visiblename: xplr
+  version: 1.2.2
+  origversion: null
+  status: newest
+  summary: A hackable, minimal, fast TUI file explorer
 - repo: alpine_3_20
   subrepo: community
   srcname: xplr
@@ -61,6 +68,17 @@
   summary: Hackable, minimal, fast TUI file explorer
   maintainers:
     - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: xplr
+  binname: xplr-doc
+  visiblename: xplr-doc
+  version: 1.2.2
+  origversion: 1.2.2-r0
+  status: newest
+  summary: TUI file explorer (documentation)
   licenses:
     - MIT
 - repo: alpine_3_22
@@ -186,7 +204,7 @@
   binname: xplr
   visiblename: xplr
   version: 1.0.1
-  origversion: 1.0.1-1
+  origversion: 1.0.1-2
   status: outdated
   summary: A hackable, minimal, fast TUI file explorer
   licenses:
@@ -209,40 +227,22 @@
   srcname: xplr
   binname: xplr
   visiblename: xplr
-  version: 1.0.1
-  origversion: 1.0.1-r0
-  status: outdated
+  version: 1.2.2
+  origversion: 1.2.2-r0
+  status: newest
   summary: TUI file explorer
   licenses:
     - MIT
-- repo: chimera
-  subrepo: user
-  srcname: xplr
-  binname: xplr-doc
-  visiblename: xplr-doc
-  version: 1.0.1
-  origversion: 1.0.1-r0
-  status: outdated
-  summary: TUI file explorer (documentation)
-  licenses:
-    - MIT
-- repo: crates_io
-  srcname: xplr
-  visiblename: xplr
-  version: 1.2.2
-  origversion: null
-  status: newest
-  summary: A hackable, minimal, fast TUI file explorer
 - repo: freebsd
   srcname: misc/xplr
   binname: xplr
   visiblename: misc/xplr
   version: 1.0.0
-  origversion: 1.0.0_9
+  origversion: 1.0.0_10
   status: outdated
   summary: Hackable, minimal, fast TUI file explorer
   maintainers:
-    - lcook@freebsd.org
+    - ports@freebsd.org
   categories:
     - misc
 - repo: gentoo_ovl_guru
@@ -356,7 +356,7 @@
   binname: xplr
   visiblename: xplr
   version: 1.0.1
-  origversion: 1.0.1-1
+  origversion: 1.0.1-2
   status: outdated
   summary: A hackable, minimal, fast TUI file explorer
   licenses:
@@ -492,7 +492,7 @@
     - xplr-debugsource
   visiblename: xplr
   version: 1.1.2
-  origversion: 1.1.2-1.1
+  origversion: 1.1.2-1.2
   status: outdated
   summary: TUI file explorer
   licenses:
@@ -787,12 +787,16 @@
     - Apache-2.0 AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND GPL-3.0-only AND MIT AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT) AND Zlib
   categories:
     - Development/Debug
-- repo: wikidata
-  srcname: Q107994278
-  visiblename: xplr
-  version: 1.2.2
-  origversion: null
-  status: newest
-  summary: TUI file explorer
+- repo: vaur
+  srcname: xplr-git
+  binname: xplr-git
+  visiblename: xplr-git
+  version: 0.20.2.r21.g6595e2e
+  origversion: 0.20.2.r21.g6595e2e-1
+  status: rolling
+  summary: A hackable, minimal, fast TUI file explorer (git)
+  maintainers:
+    - orhun@aur
+    - sayanarijit@aur
   licenses:
-    - MIT License
+    - MIT
